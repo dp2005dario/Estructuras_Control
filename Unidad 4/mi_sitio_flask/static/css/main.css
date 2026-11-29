@@ -62,7 +62,7 @@ header {
 
 .menu a:hover,
 .menu a.activo {
-  color: #000;
+  color:#0055aa;
   text-decoration: underline;
 }
 
