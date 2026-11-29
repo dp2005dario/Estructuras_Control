@@ -12,6 +12,18 @@ def home():
 def about():
     return render_template("about.html")
 
+@app.route("/contacto/")
+def contacto():
+    return render_template("contacto.html")
+
+@app.route("/hola/<nombre>/")
+def saludo(nombre):
+    return render_template("saludo.html", nombre=nombre)
+
+@app.route("/cursos/")
+def cursos():
+    lista_cursos = ["Python", "DevOps y Cloud", "Flutter"]
+    return render_template("cursos.html", cursos=lista_cursos)
 
 @app.errorhandler(404)
 def pagina_no_encontrada(error):
@@ -21,3 +33,4 @@ def pagina_no_encontrada(error):
 if __name__ == "__main__":
     # Solo para desarrollo. En un servidor real se usa gunicorn (paso 9).
     app.run(debug=True)
+

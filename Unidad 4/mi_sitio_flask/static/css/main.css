@@ -1,9 +1,9 @@
 :root {
-  --color-cabecera: #DFB887;
-  --color-panel:    #E6E6FA;
-  --color-texto:    #006600;
-  --color-logo:     #3b2410;
-  --color-enlace:   #444;
+  --color-cabecera: #df8a87;
+  --color-panel:    #030350;
+  --color-texto:    #9aff9a;
+  --color-logo:     #8bb613;
+  --color-enlace:   #f004b5;
 }
 
 *, *::before, *::after { box-sizing: border-box; }

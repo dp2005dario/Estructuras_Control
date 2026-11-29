@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+
+{% block title %} - Cursos{% endblock %}
+
+{% block content %}
+<h1>Cursos</h1>
+<ul>
+  {% for curso in cursos %}
+    <li>{{ curso }}</li>
+  {% endfor %}
+</ul>
+{% endblock %}
